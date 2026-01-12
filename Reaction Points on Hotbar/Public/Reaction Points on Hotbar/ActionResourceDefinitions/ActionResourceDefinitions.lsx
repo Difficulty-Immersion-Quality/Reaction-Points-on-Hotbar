@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="ActionResourceDefinitions">
+    <node id="root">
+      <children>
+        <node id="ActionResourceDefinition">
+          <!-- Reactions, such as &lt;LSTag Tooltip="OpportunityAttack"&gt;Opportunity Attacks&lt;/LSTag&gt;, are responses you can have to events. Reactions can trigger both during and outside of your turn. -->
+          <attribute id="Description" type="TranslatedString" handle="hb8abe274g41c8g481dgbd39g8a1c1c692457" version="3" />
+          <!-- Reaction -->
+          <attribute id="DisplayName" type="TranslatedString" handle="h43f4dbfeg0d62g49eegbecagad62630e032d" version="2" />
+          <attribute id="MaxLevel" type="uint32" value="0" />
+          <attribute id="Name" type="FixedString" value="ReactionActionPoint" />
+          <attribute id="ReplenishType" type="FixedString" value="Turn" />
+          <!-- <attribute id="ShowOnActionResourcePanel" type="bool" value="False" /> -->
+          <attribute id="ShowOnActionResourcePanel" type="bool" value="true" />
+          <attribute id="UUID" type="guid" value="45ff0f48-b210-4024-972f-b64a44dc6985" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
